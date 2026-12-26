@@ -233,5 +233,80 @@
       "WebSocket"
     ],
     "imagem": "projects/superquiz.png"
+  },
+  "framestats": {
+    "imagem": "projects/framestats.png",
+    "status": "A medição de FPS ainda não foi verificada com um jogo em execução.",
+    "resumo": "Painel pequeno e sempre visível para Windows que mostra CPU, memória, placa de vídeo e FPS no canto da tela, enquanto você joga ou trabalha.",
+    "criei": [
+      "Indicadores de CPU, RAM, uso e temperatura da GPU, memória de vídeo e FPS, cada um ligado ou desligado",
+      "Seis temas prontos ou qualquer cor, com opacidade, tamanho e posição ajustáveis",
+      "Painel que o clique atravessa e não rouba o foco, com ícone na bandeja, atalhos globais e início junto com o Windows"
+    ],
+    "conquistas": [
+      "Não usa internet, não tem telemetria, não roda como administrador e não mexe no processo dos jogos",
+      "Publicado como um único arquivo executável, que roda sem instalação",
+      "Métrica indisponível aparece como \"—\", nunca como zero nem como valor inventado",
+      "Testes automatizados com xUnit"
+    ],
+    "tecnologias": [
+      "C#",
+      ".NET",
+      "WPF",
+      "PresentMon",
+      "xUnit"
+    ],
+    "nota": "Obra da Guaxim, com autoria de Henrique Molinari e João Augusto de Freitas. Licença proprietária."
+  },
+  "InvMaster": {
+    "imagem": "projects/invmaster.png",
+    "resumo": "Controle de inventário de TI no navegador: saiba onde está cada equipamento, com quem está e o que aconteceu com ele. Pode ser instalado como aplicativo no computador e no celular.",
+    "criei": [
+      "Cadastro por categoria (computadores, laptops, periféricos, cabos e celulares), cada uma com seus campos e regras",
+      "Leitor de QR Code e código de barras que abre o ativo, além de etiqueta com QR Code para imprimir",
+      "Histórico de quem mudou o quê, busca, filtros e painel com totais por status",
+      "Exportação para Excel, importação dos dados do aplicativo anterior e perfis de administrador e operador"
+    ],
+    "conquistas": [
+      "No ar em invmaster.guaxim.com, com acesso por login e dados centralizados no servidor",
+      "Backend em módulos com camadas separadas e contrato de API compartilhado com o frontend"
+    ],
+    "tecnologias": [
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "PostgreSQL",
+      "React",
+      "Vite",
+      "PWA",
+      "Docker"
+    ],
+    "nota": "Software proprietário da Guaxim, com autoria de Henrique Molinari e João Augusto de Freitas. O código é privado."
+  },
+  "ypiresia": {
+    "status": "Fase de fundação concluída. Agenda e fila reais, teleconsulta, prontuário e app do paciente são as próximas fases.",
+    "resumo": "Plataforma de telemedicina e gestão de atendimento clínico para várias clínicas no Brasil, com segurança e conformidade (LGPD e CFM) como parte do produto.",
+    "criei": [
+      "App do médico com login em dois fatores, escolha da clínica, agenda do dia, fila e tela de teleconsulta simulada",
+      "API de autenticação e clínicas em NestJS, com sessão em cookie HttpOnly, proteção CSRF e limite de tentativas",
+      "Isolamento entre clínicas no próprio banco, com Row Level Security no PostgreSQL",
+      "Contrato OpenAPI gerado do código, com cliente TypeScript gerado"
+    ],
+    "conquistas": [
+      "Trilha de auditoria que só aceita inclusão, sem dado pessoal",
+      "Testes automatizados de integração e de ponta a ponta, com varredura de acessibilidade",
+      "Integração contínua com CodeQL e varredura de segredos"
+    ],
+    "tecnologias": [
+      "TypeScript",
+      "NestJS",
+      "React",
+      "PostgreSQL",
+      "Redis",
+      "Drizzle ORM",
+      "Docker",
+      "Playwright"
+    ],
+    "nota": "O endereço publicado é uma versão de demonstração. O código é privado."
   }
 }

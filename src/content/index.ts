@@ -6,6 +6,7 @@ import skillsRaw from './skills.json'
 import overridesRaw from './projects.overrides.json'
 import snapshotRaw from './github.snapshot.json'
 import detailsRaw from './project-details.json'
+import extraRaw from './projects.extra.json'
 import { onLang, translate } from '../i18n'
 import { applyOverrides, languagesByUse, type Overrides, type Project, type Repo, type SkillGroup } from '../lib/projects'
 
@@ -75,7 +76,7 @@ export function loadContent(raw: RawContent): Content {
 
 const bundled: RawContent = {
   profile: profileRaw, experience: experienceRaw, achievements: achievementsRaw, talks: talksRaw,
-  skills: skillsRaw, overrides: overridesRaw, snapshot: snapshotRaw, details: detailsRaw,
+  skills: skillsRaw, overrides: overridesRaw, snapshot: snapshotRaw, details: detailsRaw, extraRepos: extraRaw,
 }
 
 /** Conteúdo editado no painel admin: o servidor o embute na página (script JSON não executável). Sem servidor, usa só o do build. */

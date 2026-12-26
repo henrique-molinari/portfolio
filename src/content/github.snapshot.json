@@ -1,6 +1,53 @@
 {
-  "geradoEm": "2026-12-20T22:31:48.588Z",
+  "geradoEm": "2026-12-26T23:24:37.845Z",
   "repos": [
+    {
+      "name": "portfolio",
+      "description": "Portfólio pessoal",
+      "html_url": "https://github.com/henrique-molinari/portfolio",
+      "homepage": "https://henrique-molinari.guaxim.com/",
+      "language": "TypeScript",
+      "topics": [
+        "canvas",
+        "matrix",
+        "portfolio",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "stargazers_count": 1,
+      "pushed_at": "2026-12-25T15:19:03Z"
+    },
+    {
+      "name": "framestats",
+      "description": "FrameStats: CPU, RAM, GPU e FPS no canto da tela, no Windows",
+      "html_url": "https://github.com/henrique-molinari/framestats",
+      "homepage": null,
+      "language": "C#",
+      "topics": [],
+      "stargazers_count": 1,
+      "pushed_at": "2026-12-25T00:45:25Z"
+    },
+    {
+      "name": "telos",
+      "description": "Telos",
+      "html_url": "https://github.com/henrique-molinari/telos",
+      "homepage": "https://telos.guaxim.com",
+      "language": "Java",
+      "topics": [],
+      "stargazers_count": 1,
+      "pushed_at": "2026-12-21T23:29:52Z"
+    },
+    {
+      "name": "reels-transcritor",
+      "description": "Transcreve a fala e o texto na tela de Reels do Instagram",
+      "html_url": "https://github.com/henrique-molinari/reels-transcritor",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "stargazers_count": 1,
+      "pushed_at": "2026-12-20T23:58:38Z"
+    },
     {
       "name": "superquiz",
       "description": "SuperQuiz",
@@ -20,16 +67,6 @@
       "topics": [],
       "stargazers_count": 1,
       "pushed_at": "2026-12-20T17:30:33Z"
-    },
-    {
-      "name": "telos",
-      "description": "Telos",
-      "html_url": "https://github.com/henrique-molinari/telos",
-      "homepage": "https://telos.guaxim.com",
-      "language": "Java",
-      "topics": [],
-      "stargazers_count": 1,
-      "pushed_at": "2026-12-20T17:29:25Z"
     },
     {
       "name": "waitorbuy",
@@ -52,23 +89,6 @@
       "pushed_at": "2026-12-20T15:50:07Z"
     },
     {
-      "name": "portfolio-matrix",
-      "description": "Portfólio pessoal com tema Matrix: chuva digital, texto decodificado e projetos sincronizados do GitHub. React + TypeScript + Vite.",
-      "html_url": "https://github.com/henrique-molinari/portfolio-matrix",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [
-        "canvas",
-        "matrix",
-        "portfolio",
-        "react",
-        "typescript",
-        "vite"
-      ],
-      "stargazers_count": 1,
-      "pushed_at": "2026-12-19T16:27:57Z"
-    },
-    {
       "name": "universo-kart",
       "description": "Kart arcade 3D com ETs e tela dividida 2P, feito em Godot 4 (Raccons Games / UNIFEOB)",
       "html_url": "https://github.com/henrique-molinari/universo-kart",
@@ -77,16 +97,6 @@
       "topics": [],
       "stargazers_count": 1,
       "pushed_at": "2026-10-18T20:46:21Z"
-    },
-    {
-      "name": "reels-transcritor",
-      "description": "Transcreve a fala e o texto na tela de Reels do Instagram, localmente (Whisper + Tesseract)",
-      "html_url": "https://github.com/henrique-molinari/reels-transcritor",
-      "homepage": null,
-      "language": "JavaScript",
-      "topics": [],
-      "stargazers_count": 1,
-      "pushed_at": "2026-10-12T11:21:03Z"
     },
     {
       "name": "flutter-in-app-splash-screen",

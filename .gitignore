@@ -6,3 +6,5 @@ tsconfig.tsbuildinfo
 auditoria-saida.txt
 
 __pycache__/
+cerebro/
+cerebro-portifolio/

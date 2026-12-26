@@ -5,7 +5,10 @@
     "psyascii-studio",
     "universo-kart",
     "waitorbuy",
-    "extrato.io"
+    "extrato.io",
+    "framestats",
+    "InvMaster",
+    "ypiresia"
   ],
   "destaques": [],
   "ocultar": [],
@@ -33,6 +36,17 @@
       "titulo": "Telos",
       "site": "https://telos.guaxim.com/",
       "semCodigo": true
+    },
+    "framestats": {
+      "titulo": "FrameStats"
+    },
+    "InvMaster": {
+      "titulo": "InvMaster",
+      "site": "https://invmaster.guaxim.com/"
+    },
+    "ypiresia": {
+      "titulo": "Ypiresía",
+      "site": "https://ypiresia.guaxim.com/login"
     }
   }
 }

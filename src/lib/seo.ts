@@ -19,7 +19,7 @@ export const seoTitle = (i: SeoInput) => `${i.nome} — ${i.headline || 'Desenvo
 export function seoDescription(i: SeoInput): string {
   const role = (i.headline || 'Desenvolvedor de software').toLowerCase()
   const n = i.projects.length
-  const projetos = n > 0 ? ` Portfólio com ${n} projetos públicos, o que foi criado em cada um e links para GitHub e LinkedIn.` : ' Portfólio com links para GitHub e LinkedIn.'
+  const projetos = n > 0 ? ` Portfólio com ${n} projetos, o que foi criado em cada um e links para GitHub e LinkedIn.` : ' Portfólio com links para GitHub e LinkedIn.'
   return `${i.nome} é um ${role}.${projetos}`
 }
 
