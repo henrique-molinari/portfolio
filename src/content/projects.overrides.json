@@ -38,7 +38,8 @@
       "semCodigo": true
     },
     "framestats": {
-      "titulo": "FrameStats"
+      "titulo": "FrameStats",
+      "site": "https://framestats.guaxim.com/"
     },
     "InvMaster": {
       "titulo": "InvMaster",
