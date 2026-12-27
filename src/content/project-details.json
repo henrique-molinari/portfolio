@@ -284,6 +284,7 @@
     "nota": "Software proprietário da Guaxim, com autoria de Henrique Molinari e João Augusto de Freitas. O código é privado."
   },
   "ypiresia": {
+    "imagem": "projects/ypiresia.png",
     "status": "Fase de fundação concluída. Agenda e fila reais, teleconsulta, prontuário e app do paciente são as próximas fases.",
     "resumo": "Plataforma de telemedicina e gestão de atendimento clínico para várias clínicas no Brasil, com segurança e conformidade (LGPD e CFM) como parte do produto.",
     "criei": [
