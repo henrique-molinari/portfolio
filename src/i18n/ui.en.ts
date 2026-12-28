@@ -10,7 +10,7 @@ export const UI_EN: Record<string, string> = {
   'ver projetos': 'view projects', 'Foto de': 'Photo of', 'ler a história completa': 'read the full story',
   'feitos durante a graduação': 'university achievements', 'deslize para o lado →': 'swipe sideways →',
   'Projetos': 'Projects', 'Habilidades': 'Skills',
-  'Vamos conversar? Estes são os canais públicos.': "Let's talk? These are the public channels.",
+  'Vamos conversar? Estes são os meios de me contatar.': "Let's talk? These are the ways to reach me.",
   'Enviar mensagem': 'Send a message', 'E-mail': 'Email',
   'abrir detalhes': 'open details', 'ver detalhes': 'view details', 'anteriores': 'previous', 'próximos': 'next', 'atual': 'present',
   'Projeto não encontrado': 'Project not found', 'voltar ao início': 'back to home', 'voltar aos projetos': 'back to projects',

@@ -151,7 +151,7 @@ export function Sections() {
       <Topics />
       {ids.has('contato') && (
         <Panel id="contato" title={t('contato')}>
-          <p className="muted">{t('Vamos conversar? Estes são os canais públicos.')}</p>
+          <p className="muted">{t('Vamos conversar? Estes são os meios de me contatar.')}</p>
           <ul className="contacts">
             {p.links.whatsapp && <li><a className="contact" href={p.links.whatsapp} {...ext}><span className="ico"><WhatsappIcon /></span><span><strong>WhatsApp</strong><small>{t('Enviar mensagem')}</small></span></a></li>}
             {p.links.email && <li><a className="contact" href={`mailto:${p.links.email}`}><span className="ico"><MailIcon /></span><span><strong>{t('E-mail')}</strong><small>{p.links.email}</small></span></a></li>}
