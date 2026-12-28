@@ -214,8 +214,38 @@ html:not([data-theme="matrix"]) .place svg { margin-right: 0; color: var(--accen
 .lang-switch span { position: relative; align-self: center; text-align: center }
 .lang-switch[aria-checked="false"] span:first-child, .lang-switch[aria-checked="true"] span:last-child { color: var(--on-accent) }
 .lang-switch:hover { border-color: var(--accent) }
-html[data-theme="matrix"] .lang-switch, html[data-theme="matrix"] .lang-switch::before { border-radius: 4px }
 @media (max-width: 400px) { .lang-switch { width: 66px; font-size: .68rem } }
 @media (prefers-reduced-motion: reduce) { .lang-switch::before { transition: none } }
 /* telas muito estreitas: a barra aperta para o nome caber ao lado do interruptor */
 @media (max-width: 360px) { .appbar-in { gap: .4rem } .brand-name { font-size: .88rem } .bar-actions { gap: .3rem } .lang-switch { width: 62px } }
+
+/* laterais: logos flutuando no espaço fora da coluna de conteúdo (62rem), só em telas largas */
+.sides { display: none }
+@media (min-width: 1280px) {
+  .sides { display: block; position: fixed; inset: 0; z-index: 0; pointer-events: none }
+  .side { --gutter: calc((100vw - 62rem) / 2); --size: clamp(52px, 4.2vw, 76px); position: absolute; top: 0; bottom: 0; width: var(--gutter) }
+  .side.left { left: 0 }
+  .side.right { right: 0 }
+  .side span { position: absolute; display: grid; place-items: center; width: var(--size); height: var(--size); border: 1px solid var(--line); border-radius: 22px; background: var(--glass); box-shadow: var(--shadow); opacity: .72; animation: float 9s ease-in-out infinite alternate }
+  .side span svg, .side span img { width: 48%; height: 48% }
+  /* --x é a fração do espaço livre da lateral: o logo nunca invade o conteúdo */
+  .side span { left: calc((var(--gutter) - var(--size)) * var(--x)) }
+  .side.right span { left: auto; right: calc((var(--gutter) - var(--size)) * var(--x)) }
+  .side span:nth-child(1) { top: 14%; --x: .62 }
+  .side span:nth-child(2) { top: 28%; --x: .2; animation-duration: 11s; animation-delay: -3s; scale: .82 }
+  .side span:nth-child(3) { top: 43%; --x: .72; animation-duration: 8s; animation-delay: -5s; scale: .9 }
+  .side span:nth-child(4) { top: 58%; --x: .28; animation-duration: 12s; animation-delay: -2s }
+  .side span:nth-child(5) { top: 73%; --x: .66; animation-duration: 10s; animation-delay: -7s; scale: .8 }
+  .side span:nth-child(6) { top: 87%; --x: .24; animation-duration: 13s; animation-delay: -4s; scale: .9 }
+  .side.right span:nth-child(odd) { animation-direction: alternate-reverse }
+}
+@keyframes float { from { transform: translate3d(0, -12px, 0) rotate(-6deg) } to { transform: translate3d(0, 12px, 0) rotate(6deg) } }
+@media (prefers-reduced-motion: reduce) { .side span { animation: none !important } }
+
+/* barra: idioma e tema com a mesma altura, separados do menu */
+.bar-actions { flex: none }
+.bar-actions .icon-btn, .appbar-in > .menu-btn { width: 38px; height: 38px }
+.bar-actions .lang-switch { height: 38px; width: 82px }
+@media (min-width: 860.02px) { .bar-actions { padding-left: .75rem; border-left: 1px solid var(--line) } }
+@media (max-width: 400px) { .bar-actions .lang-switch { width: 70px } }
+@media (max-width: 360px) { .bar-actions .lang-switch { width: 64px } }

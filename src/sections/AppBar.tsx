@@ -44,7 +44,7 @@ export function AppBar({ name, sections, view, lang, onToggleLang, scheme, onTog
 
   const top = (e: React.MouseEvent) => {
     setOpen(false)
-    if (view === 'home') { e.preventDefault(); window.scrollTo({ top: 0 }); history.replaceState(null, '', '#/') }
+    if (view === 'home') { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); history.replaceState(null, '', '#/') }
   }
 
   return (

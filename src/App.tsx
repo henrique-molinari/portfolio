@@ -18,6 +18,7 @@ import { trackHit } from './lib/track'
 import { applyLook, loadMatrix, loadScheme, lookOf, saveMatrix, saveScheme, type Scheme } from './lib/theme'
 import { AppBar } from './sections/AppBar'
 import { useSecretTap } from './sections/useSecretTap'
+import { SideDecor } from './effects/SideDecor'
 
 // O painel admin só é baixado quando alguém o abre (fora do JS inicial).
 const AdminPage = lazy(() => import('./admin/AdminPage'))
@@ -117,17 +118,19 @@ export default function App() {
     document.documentElement.classList.toggle('calm', reduced)
   }, [reduced])
 
-  const go = useCallback((e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+  const go = useCallback((e: React.MouseEvent, id: string) => {
     const target = document.getElementById(id)
     if (!target) return
     e.preventDefault()
-    const jump = () => {
-      target.scrollIntoView({ behavior: 'auto', block: 'start' })
-      target.focus({ preventScroll: true })
-      history.replaceState(null, '', `#${id}`)
-    }
-    if (wipeOn.current) { setWipe((n) => n + 1); window.setTimeout(jump, 300) } else jump()
-  }, [])
+    target.scrollIntoView({ behavior: fx ? 'smooth' : 'auto', block: 'start' }) // rola até o tópico
+    target.focus({ preventScroll: true })
+    history.replaceState(null, '', `#${id}`)
+  }, [fx])
+  // links de âncora dentro do conteúdo (ex.: "ver projetos") rolam do mesmo jeito que a barra
+  const onAnchor = useCallback((e: React.MouseEvent) => {
+    const href = (e.target as Element).closest('a[href^="#"]')?.getAttribute('href')
+    if (href && !href.startsWith('#/')) go(e, href.slice(1))
+  }, [go])
 
   // Pílula azul (só no Matrix): os olhos fecham, o visual volta ao comum por baixo e eles abrem.
   const wakeUp = useCallback(() => {
@@ -175,11 +178,12 @@ export default function App() {
       {isMatrix && <RainWipe trigger={wipe} />}
       {waking && <div className="wake" aria-hidden="true"><i /><i /></div>}
       {!isMatrix && <div className="orbs" aria-hidden="true"><i /><i /><i /></div>}
+      {!isMatrix && <SideDecor names={content.skills.flatMap((g) => g.itens)} />}
       {view !== 'admin' && (
         <AppBar name={content.profile.nome} sections={sections} lang={lang} onToggleLang={toggleLang} view={view === 'home' ? 'home' : 'project'} scheme={scheme} onToggleScheme={toggleScheme} onGo={go} showTheme={!isMatrix} />
       )}
       <div className="shell">
-        <main id="conteudo" tabIndex={-1}>
+        <main id="conteudo" tabIndex={-1} onClick={onAnchor}>
           {view === 'admin' ? <Suspense fallback={<p className="muted">carregando…</p>}><AdminPage onExit={onExitAdmin} /></Suspense>
             : route.page === 'project' ? <ProjectPage name={route.name} /> : route.page === 'feito' ? <AchievementPage id={route.id} /> : route.page === 'detalhe' ? <DetailPage kind={route.kind} id={route.id} /> : <><Hero onSecret={onSecret} matrix={isMatrix} /><Sections /></>}
         </main>
