@@ -309,5 +309,33 @@
       "Playwright"
     ],
     "nota": "O endereço publicado é uma versão de demonstração. O código é privado."
+  },
+  "grade": {
+    "imagem": "projects/grade.png",
+    "status": "A troca de senha por e-mail ainda não funciona no site publicado, e não há sincronização entre aparelhos.",
+    "resumo": "Planner de estudos que roda no navegador e reúne matérias, tarefas e materiais em um só lugar, contra a procrastinação e a desorganização.",
+    "criei": [
+      "Quadro kanban personalizável por matéria, com arrastar pelo dedo, mouse ou teclado",
+      "Resumos em texto com salvamento automático, resumos em áudio, grade semanal de estudo e exercícios com correção",
+      "Servidor Node próprio para contas e sessões, com SQLite, senha em scrypt e e-mail assinado com DKIM",
+      "Exportação e importação de todos os dados em um arquivo JSON"
+    ],
+    "conquistas": [
+      "Instalável como PWA e funciona sem internet depois da primeira visita",
+      "O conteúdo dos estudos fica no próprio aparelho; o servidor guarda só o necessário para a conta",
+      "Arquitetura MVVM com as fronteiras entre camadas verificadas pelo lint",
+      "Testes unitários, de componentes, do servidor e de ponta a ponta"
+    ],
+    "tecnologias": [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Node.js",
+      "SQLite",
+      "PWA",
+      "Playwright",
+      "Docker"
+    ],
+    "nota": "Licença proprietária."
   }
 }

@@ -8,7 +8,8 @@
     "extrato.io",
     "framestats",
     "InvMaster",
-    "ypiresia"
+    "ypiresia",
+    "grade"
   ],
   "destaques": [],
   "ocultar": [],
@@ -48,6 +49,11 @@
     "ypiresia": {
       "titulo": "Ypiresía",
       "site": "https://ypiresia.guaxim.com/login"
+    },
+    "grade": {
+      "titulo": "Grade",
+      "site": "https://grade.guaxim.com/",
+      "linguagem": "TypeScript"
     }
   }
 }

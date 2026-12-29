@@ -139,5 +139,15 @@
   "Testes automatizados de integração e de ponta a ponta, com varredura de acessibilidade": "Automated integration and end-to-end tests, with accessibility scanning",
   "Integração contínua com CodeQL e varredura de segredos": "Continuous integration with CodeQL and secret scanning",
   "O endereço publicado é uma versão de demonstração. O código é privado.": "The published address is a demo version. The code is private.",
-  "Licença proprietária.": "Proprietary license."
+  "Licença proprietária.": "Proprietary license.",
+  "A troca de senha por e-mail ainda não funciona no site publicado, e não há sincronização entre aparelhos.": "Password reset by email does not work on the published site yet, and there is no sync between devices.",
+  "Planner de estudos que roda no navegador e reúne matérias, tarefas e materiais em um só lugar, contra a procrastinação e a desorganização.": "A study planner that runs in the browser and brings subjects, tasks and materials together in one place, against procrastination and disorganisation.",
+  "Quadro kanban personalizável por matéria, com arrastar pelo dedo, mouse ou teclado": "Customisable kanban board per subject, with drag and drop by touch, mouse or keyboard",
+  "Resumos em texto com salvamento automático, resumos em áudio, grade semanal de estudo e exercícios com correção": "Text summaries with autosave, audio summaries, a weekly study timetable and self-checking exercises",
+  "Servidor Node próprio para contas e sessões, com SQLite, senha em scrypt e e-mail assinado com DKIM": "Own Node server for accounts and sessions, with SQLite, scrypt password hashing and DKIM-signed email",
+  "Exportação e importação de todos os dados em um arquivo JSON": "Export and import of all data as a JSON file",
+  "Instalável como PWA e funciona sem internet depois da primeira visita": "Installable as a PWA and works offline after the first visit",
+  "O conteúdo dos estudos fica no próprio aparelho; o servidor guarda só o necessário para a conta": "Study content stays on the device; the server keeps only what the account needs",
+  "Arquitetura MVVM com as fronteiras entre camadas verificadas pelo lint": "MVVM architecture with layer boundaries enforced by lint",
+  "Testes unitários, de componentes, do servidor e de ponta a ponta": "Unit, component, server and end-to-end tests"
 }
